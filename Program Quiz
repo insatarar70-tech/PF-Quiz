@@ -1,0 +1,12 @@
+N = int(input("Enter number of purchases:"))
+total_amount = 0
+basic_count = 0
+for i in range(N):
+    price = int(input("Enter price of snack:"))
+    if price<80:
+        print("Basic snack")
+        basic_count += 1     
+        total_amount += price
+        
+        print("Total amount received:",total_amount)
+        print("Number of snacks sold:",basic_count)
